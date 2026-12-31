@@ -49,7 +49,7 @@ class MorseConverterApp:
         style.configure("Section.TLabel", font=("Segoe UI", 11, "bold"))
         style.configure("Primary.TButton", font=("Segoe UI", 11, "bold"))
 
-    def setup_ui(self) -> None:
+    def setup_ui(self):
         main = ttk.Frame(self.root, padding=24)
         main.pack(fill="both", expand=True)
 
